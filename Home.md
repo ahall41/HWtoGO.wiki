@@ -6,7 +6,7 @@ The scripts are all within the folder Organs, with (usually) one PHP file per sa
 
 If you wish to run the scripts yourself, they assume that each sample set is in its own folder under {HOME}/GrandOrgue/Organs (where {HOME} is your home directory) - change the ROOT constant as appropriate. 
 
-There are some potentially useful folder:
+There are some potentially useful folders:
 * GOClasses: contains classes for creating the GO ODF, with one class representing each potential GO object
 * HWClasses: contains classes for reading HW data.
 
